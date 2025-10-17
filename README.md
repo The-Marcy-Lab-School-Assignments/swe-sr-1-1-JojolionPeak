@@ -75,5 +75,5 @@ personMaker("Jojo", 21, 'NYC', 'One Piece');
     - What's inside the **curly braces** is called a **code block**
 - On **Line 3**, the programmer created their person object. Enter the code block of the **object**.
 - On **Lines 5-9**, the programmer created **keys** that have the same names and values as the **parameters**. Exits object code block.
-- On **Lines 11-13**, the programmer logged a message using a key: value pair in the person object and string interpolation, and used a return statement to back out of the function. Exits the function code block.
-- On **Line 17**, the programmer called the **arrow function**: `createPerson` and gave the function values for all it's **parameters** to test their function.
+- On **Lines 10-11**, the programmer logged a message using a key: value pair in the person object and string interpolation, and used a return statement to back out of the function. Exits the function code block.
+- On **Line 16**, the programmer called the **arrow function**: `createPerson` and gave the function values for all it's **parameters** to test their function.
