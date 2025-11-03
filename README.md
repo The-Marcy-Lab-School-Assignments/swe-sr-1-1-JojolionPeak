@@ -30,12 +30,50 @@ Below, we've provided an outline for your response but feel free to modify it as
 
 ### Response
 
-[Replace with your explanation of the concept with an analogy]
+## Technical Definition
 
-Check out this example:
+A Function is a subprogram that can be called by code within a program. According to MDN, functions have two main parts:
+
+
+  >- Parameters that you pass values into when you call the function.
+  >- Block of code where you give your computer instructions for what to do while the function is running.
+
+Together, these two components of a function can be used to **return** a value or set of values.
+
+  ## Analogy
+
+Functions are similar to **To-Do lists** because, just like a To-Do list, the function will execute the body of code inside of it, and allow you to just **call** the function and give your computer that list so that you don't have to keep typing out the same code and being repetitive.
+
+
+ ## Arrow function example:
 
 ```js
-// Add your example here
+const personMaker = (name, age, location, hobby) => {
+// func takes in name, age, location, and hobby as input
+    const person = {
+// creates a person object to recieve these values
+        name: name,
+        age: age,
+        location: location,
+        hobby: hobby
+// adds  key: value pairs to the objects
+    };
+    console.log(`Howdy ${person["name"]}, how are you doing?`);
+    return;
+// logs a message then returns out of the function
+};
+
+personMaker("Jojo", 21, 'NYC', 'One Piece');
+// func call with inputs
+
 ```
 
-[Replace with your explanation of the example and explanation of the syntax]
+ ## Line by Line Explanation
+
+- On **Line 1**, the programmer declared the function using **arrow syntax** and gave it parameters. Enter the code block of the function.
+    - **Arrow syntax** looks like this `const funcName = (param) => {}`
+    - What's inside the **curly braces** is called a **code block**
+- On **Line 3**, the programmer created their person object. Enter the code block of the **object**.
+- On **Lines 5-9**, the programmer created **keys** that have the same names and values as the **parameters**. Exits object code block.
+- On **Lines 10-11**, the programmer logged a message using a key: value pair in the person object and string interpolation, and used a return statement to back out of the function. Exits the function code block.
+- On **Line 16**, the programmer called the **arrow function**: `createPerson` and gave the function values for all it's **parameters** to test their function.
